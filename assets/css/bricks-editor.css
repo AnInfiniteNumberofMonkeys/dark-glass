@@ -143,27 +143,26 @@ div.mce-edit-area, div.mce-panel {
     }
 }
 
-
-body #bricks-structure #bricks-panel-header, body.at-has-shortcuts-sidebar #bricks-structure main.panel-content {
-    grid-column: 1/2;
+#bricks-panel-header {
+	padding-top: 4px !important;
 }
 
-body #bricks-structure main.panel-content {
-    grid-row: 3 / -1;
+#bricks-panel-header .title {
+	font-size: 12px !important;
+	line-height: 20px !important;
 }
 
-/* Shortcuts bar formatting tweaks */
-.brxbo-bar-separator {
-    background: #555 !important;
-    width: 100%  !important;
+#bricks-panel-tabs {
+	display: none !important;
 }
 
-.brxbo-bar-item[data-element-name="heading"] svg {
-    width: 28px;
-    height: 28px;
-    margin-left: 8px;
+[data-controlkey=loopSeparator] .control-separator {
+	margin-bottom: 8px !important;
 }
 
+#bricks-panel-element-quick-access {
+	justify-content: center;
+}
 
 /* More prominent beginning of pinned layout panel */
 #bricks-panel-element #bricks-pinned-section .pinned-groups-container {
