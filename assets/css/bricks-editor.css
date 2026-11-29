@@ -156,7 +156,7 @@ div.mce-edit-area, div.mce-panel {
 	display: none !important;
 }
 
-[data-controlkey=loopSeparator] .control-separator {
+.bricks-panel-controls li[data-controlkey="loopSeparator"] .control-separator {
 	margin-bottom: 8px !important;
 }
 
