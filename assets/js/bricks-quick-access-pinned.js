@@ -270,7 +270,31 @@
       Array.prototype.forEach.call(section.querySelectorAll('.pinned-group'), function (g) {
         g.classList.toggle(OPEN_CLASS, collapsed && g.getAttribute('data-control-group') === openGroup);
       });
+
+      var cssVisible = collapsed ? openGroup === '_css' : pins.indexOf('_css') !== -1;
+      if (cssVisible) ensureSuperPowerCSS();
     }
+  }
+
+  // Advanced Themer mounts its SuperPower CSS editor only when the panel
+  // looks like the Style tab with the CSS group open. In the pinned area
+  // the panel stays on the Content tab, so on some setups that check
+  // fails and the field is left as a plain textarea. Mount it through
+  // Advanced Themer's own method, honouring its feature toggle.
+  function ensureSuperPowerCSS() {
+    var at = window.ADMINBRXC;
+    if (!at || typeof at.mountSuperPowerCSSCM !== 'function') return;
+    try {
+      if (at.helpers && typeof at.helpers.isBuilderTweaksTabActive === 'function' && !at.helpers.isBuilderTweaksTabActive()) return;
+      var features = at.globalSettings && at.globalSettings.elementFeatures;
+      if (!features || Object.keys(features).map(function (k) { return features[k]; }).indexOf('superpower-custom-css') === -1) return;
+    } catch (err) {
+      return;
+    }
+    var field = document.querySelector('#bricks-pinned-section .pinned-group[data-control-group="_css"] [data-controlkey="_cssSuperPowerCSS"]');
+    var textarea = field && field.querySelector('textarea');
+    if (!textarea || textarea.dataset.mounted === 'true') return;
+    at.mountSuperPowerCSSCM(textarea);
   }
 
   // Scroll an opened group's title to the top of the pinned area, and let
