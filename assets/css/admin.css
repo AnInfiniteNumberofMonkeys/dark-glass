@@ -4867,6 +4867,23 @@ body.os-active os-tabpanel:has( [data-desktop-mode-plugins-editor-host] ) > .os-
 header.os-people__hero > div {
     display: none;
 }
+
+/* ==========================================================================
+   IMDG widgets overhang fix (OpenStation)
+   OpenStation sizes the widgets column with
+   bottom: calc(var(--os-work-area-inset-bottom, 80px) - 24px)
+   so it reaches 24px into the bottom dock's reserved space for card
+   shadows. With the dock on the side that inset is 0, so the column
+   hangs 24px below the desktop area and makes the area scrollable.
+   Anything that then scrolls the area (scrollIntoView, focus, drag
+   autoscroll) shifts a maximized window up under the admin bar and
+   leaves a 24px strip at the bottom. Clamping at 0 removes the overflow
+   so the area cannot scroll at all. The column's own 40px bottom
+   padding still leaves room for the card shadows.
+   ========================================================================== */
+body.os-active .os-widgets {
+	bottom: max( 0px, calc( var( --os-work-area-inset-bottom, 80px ) - 24px ) );
+}
 	
 /*** 20. User profile                                            */
 
