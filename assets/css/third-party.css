@@ -10,7 +10,6 @@
 /*** Members *****************/
 /*** WPCodebox ***************/
 /*** Rank Math ***************/
-/*** WP Offload Media ********/
 /*** Motionpage 2.X **********/
 /*** Advanced dB Cleaner *****/
 /*** CIMO ********************/
@@ -3255,7 +3254,11 @@ body.js.is-fullscreen-mode {
 }
 
 .snippet-list-wrap .snippet-list-container-wrap-inner {
-	  max-height: calc(90vh - 36px) !important;
+	max-height: calc(90vh + 5px);
+}
+
+.list-container > div:last-child (
+	display: none;
 }
 
 
@@ -3445,15 +3448,6 @@ div.rank-math-modal .components-modal__header, .rank-math-editor>.components-tab
 
 #rank-math-metabox-wrapper {
 	background: none !important;
-}
-
-
-/*****************************/
-/*** WP Offload Media ********/
-/*****************************/
-
-body.settings_page_amazon-s3-and-cloudfront #wpcontent #wpbody #wpbody-content .wpome .wpome-wrapper {
-  max-width: 100% !important;
 }
 
 
