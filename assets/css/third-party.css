@@ -3255,10 +3255,6 @@ body.js.is-fullscreen-mode {
   height: 100% !important;
 }
 
-.snippet-list-wrap .snippet-list-container-wrap-inner {
-  scrollbar-color: #5a606c var(--main-wpcb-bg-color) !important;
-}
-
 .snippet-list-wrap {
   margin-top: 0 !important;
 }
@@ -3305,6 +3301,9 @@ body.js.is-fullscreen-mode {
 	border-top: none !important;
 }
 
+.snippet-list-wrap .snippet-list-container-wrap-inner {
+	  max-height: calc(90vh - 36px) !important;
+}
 
 /*****************************/
 /*** Main WP *****************/
