@@ -5,16 +5,13 @@
 /*** Admin Columns Pro *******/
 /*** Woocommerce *************/
 /*** Tablepress **************/
-/*** CheckoutWC **************/
 /*** View Admin As ***********/
 /*** Perfmatters *************/
 /*** Members *****************/
 /*** WPCodebox ***************/
-/*** Main WP *****************/
 /*** Rank Math ***************/
 /*** WP Offload Media ********/
 /*** Motionpage 2.X **********/
-/*** Bricks Boost ************/
 /*** Advanced dB Cleaner *****/
 /*** CIMO ********************/
 /*** RCP *********************/
@@ -2980,50 +2977,6 @@ body .jexcel>tbody>tr>.jexcel_row {
   left: 0;
 }
 
-/*****************************/
-/*** CheckoutWC **************/
-/*****************************/
-
-.woocommerce-search.woocommerce-select-control .woocommerce-select-control__option .woocommerce-search__result-thumbnail {
-  width: 48px;
-  height: 48px;
-}
-
-.cfw-admin-content-wrap {
-  padding: 72px 0 0 0;
-}
-
-.toplevel_page_meowapps-main-menu img {
-  right: 27px;
-  margin-left: 0 !important;
-  margin-top: 0 !important;
-}
-
-.cfw-admin-page:not(.post-type-cfw_order_bumps):not(.post-type-cfw_pickup_location):not(.post-type-cfw_acr_emails) #wpbody-content {
-  padding-top: 75px !important;
-}
-
-body:not(.os-chromeless) #cfw_admin_page_header {
-  top: 60px !important;
-  width: calc(100% - 335px) !important;
-}
-
-body.os-chromeless #cfw_admin_page_header {
-  top: 12px !important;
-  width: calc(100% - 16px) !important;
-}
-
-.cfw-tw .bg-white {
-	background: none;
-}
-
-.cfw-tw .bg-blue-500 {
-	background-color: var(--color-primary);
-}
-
-.cfw-tw :is(.divide-gray-200>:not([hidden])~:not([hidden])) {
-	border: none;
-}
 
 /*****************************/
 /*** View Admin As ***********/
@@ -3305,27 +3258,6 @@ body.js.is-fullscreen-mode {
 	  max-height: calc(90vh - 36px) !important;
 }
 
-/*****************************/
-/*** Main WP *****************/
-/*****************************/
-
-body.mainwp_page_managesites #wpcontent {
-  height: 100%;
-  width: 100%;
-}
-
-body.mainwp_page_managesites #wpbody-content {
-  width: 100%;
-}
-
-body.mainwp_page_managesites #mainwp-top-header {
-  width: calc(100% - 40px);
-}
-
-#adminmenuback, #adminmenuwrap, #adminmenu, #adminmenu .wp-submenu, #adminmenu .wp-submenu-wrap, .folded #adminmenu .wp-has-current-submenu .wp-submenu {
- width: 100%;
- max-width: var(--sidebar-width);
-}
 
 /*****************************/
 /*** Rank Math ***************/
@@ -3553,81 +3485,6 @@ body.settings_page_amazon-s3-and-cloudfront #wpcontent #wpbody #wpbody-content .
   transition: var(--transition);
   height: var(--element_height);
   line-height: 1;
-}
-
-
-
-/*****************************/
-/*** Bricks Boost ************/
-/*****************************/
-
-.brxbo-tab-content {
-  border-radius: 16px;
-  background: var(--color-bkgrd-highlight);
-  border-color: var(--color-border);
-  margin-top: 10px;
-}
-
-.brxbo-toggle input:checked+.brxbo-toggle-slider {
-  background-color: var(--color-primary);
-}
-
-.brxbo-qa-header p {
-  color: var(--color-text-base-faded);
-}
-
-.brxbo-count {
-  background: var(--color-bright);
-}
-
-.brxbo-sortable-list,
-.brxbo-element-list {
-  background: var(--color-bkgrd-0);
-  border-radius: 12px;
-  border-color: var(--color-border);
-}
-
-.brxbo-el-item {
-  background: var(--color-bkgrd-2);
-  border-color: var(--color-border-row);
-}
-
-.brxbo-el-item:hover {
-  background: var(--color-bkgrd-highlight);
-}
-
-.brxbo-el-item.brxbo-el-selected {
-    background: var(--color-bkgrd-highlight-light) !important;
-    box-shadow: none;
-}
-
-.brxbo-drag-handle,
-.brxbo-el-icon,
-.brxbo-el-remove {
-  color: var(--color-text-base);
-}
-
-.brxbo-el-separator {
-  background: var(--color-bkgrd-highlight) !important;
-}
-
-.brxbo-el-add {
-  color: var(--color-primary);
-}
-
-.brxbo-el-add:hover {
-  background-color: var(--color-primary);
-  color: var(--color-foreground);
-}
-
-.brxbo-cat-header {
-  background: var(--color-bkgrd-highlight-light);
-  color: var(--color-foreground);
-}
-
-.brxbo-shortcuts-table code,
-.brxbo-shortcuts-table kbd {
-  background-color: var(--color-bkgrd-highlight-light);
 }
 
 
