@@ -3258,14 +3258,18 @@ body.js.is-fullscreen-mode {
 }
 
 .list-container > div:last-child {
-	display: none;
+	display: none !important;
 }
 
-.wpcb-theme-dark .edit-snippet-wrap>div:nth-child(2) {
-  background-color: var(--color-background-row-alt);
+.App .wpcb-theme-dark .edit-snippet-wrap>div:nth-child(2) {
+  background-color: var(--color-background-row-alt) !important;
   overflow: auto;
 }
 
+#wpbody-content .wpcb-theme-dark .list-container {
+	background-color: var(--color-background-row-alt) !important;
+	  margin-right: 2px;
+}
 
 /*****************************/
 /*** Rank Math ***************/
