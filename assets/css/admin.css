@@ -3068,6 +3068,10 @@ ul#adminmenu .menu-icon-post a.wp-has-current-submenu:after {
     color: var(--color-foreground);
 }
 
+.edit-post-meta-boxes-main__presenter > button:is(:hover,:focus-visible) {
+	color: var(--color-accent);
+}
+
 .editor-post-featured-image__container .components-responsive-wrapper img {
     width: 100%;
     height: 100%;
