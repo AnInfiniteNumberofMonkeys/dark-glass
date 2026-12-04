@@ -170,6 +170,18 @@ add_action( 'admin_enqueue_scripts', function () {
         true // Load in footer
     );
 
+    // OpenStation scroll guard: snaps the shell, desktop area and windows
+    // back to scroll 0 if iframe code (e.g. scrollIntoView) scrolls them.
+    // Parent shell only; self-guards on body.os-active. See file header.
+    $desktop_mode_scroll_guard_path = IMDG_PLUGIN_DIR . 'assets/js/desktop-mode-scroll-guard.js';
+    wp_enqueue_script(
+        'imdg-desktop-mode-scroll-guard',
+        IMDG_PLUGIN_URL . 'assets/js/desktop-mode-scroll-guard.js',
+        [],
+        file_exists( $desktop_mode_scroll_guard_path ) ? filemtime( $desktop_mode_scroll_guard_path ) : IMDG_VERSION,
+        true // Load in footer
+    );
+    
     // Desktop right-click menu: trims the wallpaper context menu down to
     // New URL / Show desktop / OpenStation Preferences and adds a "Close all
     // windows" item (see file header). Depends on wp-hooks, which
