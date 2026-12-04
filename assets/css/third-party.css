@@ -3254,11 +3254,16 @@ body.js.is-fullscreen-mode {
 }
 
 .snippet-list-wrap .snippet-list-container-wrap-inner {
-	max-height: calc(90vh + 5px);
+	max-height: calc(100vh - 116px);
 }
 
 .list-container > div:last-child (
 	display: none;
+}
+
+.wpcb-theme-dark .edit-snippet-wrap>div:nth-child(2) {
+  background-color: var(--color-background-row-alt);
+  overflow: scroll;
 }
 
 
