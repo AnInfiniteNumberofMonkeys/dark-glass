@@ -625,6 +625,10 @@ wp-admin-bar-wp-logo-external {
 	display: none;
 }
 
+#wpadminbar .ab-top-menu>li.menupop.hover, #wpadminbar.nojs .ab-top-menu>li.menupop:hover, #wpadminbar:not(.mobile) .ab-top-menu>li:hover {
+	background: var(--color-white-trans-10) !important;
+}
+
 @media screen and (max-width: 960px) {
 	body:not(.os-chromeless):not(.os-active) #wpadminbar {
 	    display: none !important;
