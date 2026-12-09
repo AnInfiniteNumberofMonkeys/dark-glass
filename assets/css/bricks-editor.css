@@ -516,9 +516,9 @@ ul.controls li[data-controlkey="classConverterSeparator"], ul.controls li[data-c
     min-height: 1024px !important;
 }
 
-.bricks-panel .button span, .bricks-panel button span {
+/* .bricks-panel .button span, .bricks-panel button span {
     display: inline !important;
-}
+} */
 
 #brxc-main-at-menu.show {
     z-index: 9999 !important;
