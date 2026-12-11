@@ -192,4 +192,13 @@ add_action( 'wp_enqueue_scripts', function () {
 		file_exists( $qp ) ? filemtime( $qp ) : IMDG_VERSION,
 		true
 	);
+	// Advanced Themer: hide CSS variable suggestions while the value has digits.
+	$af = IMDG_PLUGIN_DIR . 'assets/js/bricks-at-autocomplete-filter.js';
+	wp_enqueue_script(
+		'imdg-bricks-at-autocomplete-filter',
+		IMDG_PLUGIN_URL . 'assets/js/bricks-at-autocomplete-filter.js',
+		[],
+		file_exists( $af ) ? filemtime( $af ) : IMDG_VERSION,
+		true
+	);	
 }, 20 );
