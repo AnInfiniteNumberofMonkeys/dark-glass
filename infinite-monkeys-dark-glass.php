@@ -3,7 +3,7 @@
  * Plugin Name:       Infinite Monkeys Dark Glass Admin Theme
  * Plugin URI:        https://infinitemonkeys.ca/wp-admin-theme
  * Description:       A clean, minimalist dark admin theme for WordPress with frosted glass effects, built for fellow night owls. Fully integrated with OpenStation, with a tidier admin bar, a smoother Bricks editor and quieter block editor screens.
- * Version:           1.8.1.3
+ * Version:           1.8.2
  * Author:            An Infinite Number of Monkeys
  * Author URI:        https://infinitemonkeys.ca
  * License:           GPL-2.0-or-later
@@ -16,7 +16,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // ── Plugin constants ────────────────────────────────────────────────────────
-define( 'IMDG_VERSION',    '1.8.1.3' );
+define( 'IMDG_VERSION',    '1.8.2' );
 define( 'IMDG_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'IMDG_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
