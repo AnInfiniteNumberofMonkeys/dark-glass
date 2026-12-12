@@ -152,8 +152,8 @@ div.mce-edit-area, div.mce-panel {
 	line-height: 20px !important;
 }
 
-#bricks-panel-tabs {
-	display: none !important;
+#bricks-panel-element #bricks-panel-tabs {
+	display: none;
 }
 
 .bricks-panel-controls li[data-controlkey="loopSeparator"] .control-separator {
