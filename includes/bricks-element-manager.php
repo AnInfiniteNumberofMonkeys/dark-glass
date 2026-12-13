@@ -29,11 +29,6 @@
  * in a page, template or component: a disabled element that is in use stops
  * rendering, exactly as it would for Bricks' own general elements.
  *
- * Install: save as includes/bricks-element-manager.php and add this line to
- * infinite-monkeys-dark-glass.php, after the bricks-compat.php line:
- *
- *   require_once IMDG_PLUGIN_DIR . 'includes/bricks-element-manager.php';
- *
  * To turn it off on one site (for example in WPCodeBox):
  *
  *   add_filter( 'imdg_enforce_bricks_element_manager', '__return_false' );
