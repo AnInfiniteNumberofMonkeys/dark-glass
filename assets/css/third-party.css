@@ -2966,7 +2966,24 @@ ul.order_notes li .note_header {
 body.woocommerce_page_wc-settings #mainform .subsubsub li:first-child a {
 	padding: 8px 12px !important;
 }
-	
+
+.wc-backbone-modal .wc-backbone-modal-content {
+	background: var(--color-dark-background) !important;
+}
+
+
+.wc-order-preview .order-status {
+  background-color: var(--color-diffused) !important;
+}
+
+.fulfillment-status>span, .order-status>span {
+	color: var(--color-info) !important;
+}
+
+.wc-backbone-modal-main .wc-backbone-modal-header .modal-close-link:focus, .wc-backbone-modal-main .wc-backbone-modal-header .modal-close-link:hover {
+	background: none !important;
+	color: var(--color-white) !important;
+}
 
 /*****************************/
 /*** Tablepress **************/
