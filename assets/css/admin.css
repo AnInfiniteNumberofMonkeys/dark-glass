@@ -131,6 +131,10 @@ body:not([data-builder-window='main']):not([data-builder-window='iframe']) {
     font-size: var(--text-base);
 }
 
+div.error a, div.notice a, div.updated a {
+	color: var(--color-white);
+}
+
 a {
     color: var(--color-primary);
     transition: var(--transition-common);
@@ -327,6 +331,8 @@ html.wp-toolbar {
         transform: rotate(360deg);
     }
 }
+
+
 
 /*****************************************************************/
 /*** 3. LOGIN                                                    */
