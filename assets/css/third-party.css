@@ -4379,65 +4379,65 @@ body.post-type-viwec_template #poststuff .clear, body.post-type-viwec_template_b
 
 /* Novamira ******************/
 
-.novamira-admin-header-wrap {
+#wpcontent .novamira-admin-header-wrap {
 	background: none;
 }
 
-.novamira-connect-section {
+#wpcontent .novamira-connect-section {
 	background: var(--color-white-trans-10);
 	border-color: var(--color-border);
   	box-shadow: none;
 }
 
-.novamira-step-badge {
+#wpcontent .novamira-step-badge {
 	background: var(--color-white-trans-80);
   	color: var(--color-dark-background);
 }
 
-#novamira-settings-form label {
+#wpcontent #novamira-settings-form label {
 	color: var(--color-foreground);
 }
 
-.novamira-client-chooser {
+#wpcontent .novamira-client-chooser {
 	border-color: var(--color-white-trans-50);
 }
 
-.novamira-client-tab {
+#wpcontent .novamira-client-tab {
 	background: var(--color-muted-foreground);
 }
 
-.novamira-client-tab.active {
+#wpcontent .novamira-client-tab.active {
     background: var(--color-primary);
     border-color: var(--color-primary);
 }
 
-.novamira-method-card, .nm-asks, .nm-card {
+#wpcontent .novamira-method-card, #wpcontent .nm-asks, #wpcontent .nm-card {
 	background: var(--color-white-trans-10);
 	border-color: var(--color-border);
 	color: var(--color-foreground);
 }
 
-.nm-levels-title {
+#wpcontent .nm-levels-title {
 	color: var(--color-white);
 }
 
-.nm-level-intro, .nm-level-name {
+#wpcontent .nm-level-intro, #wpcontent .nm-level-name {
 	color: var(--color-foreground);
 }
 
-.nm-actions {
+#wpcontent .nm-actions {
 	border-color: var(--color-white-trans-50);
 }
 
-.nm-level {
+#wpcontent .nm-level {
 	background: var(--color-white-trans-20);
 }
 
-.nm-level:has(input:checked) {
+#wpcontent .nm-level:has(input:checked) {
 	background: var(--color-accent);
 	box-shadow: none;
 }
 
-.novamira-step-heading, .nm-level:has(input:checked) .nm-level-name {
+#wpcontent .novamira-step-heading, #wpcontent .nm-level:has(input:checked) .nm-level-name {
 	color: var(--color-white);
 }
