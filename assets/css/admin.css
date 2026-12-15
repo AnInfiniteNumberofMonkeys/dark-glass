@@ -90,7 +90,7 @@
     --color-input: #ba8bc440;
     --color-input-bg: #ffffff0d;
 
-    --wp-admin-theme-color: var(--color-accent);
+    --wp-admin-theme-color: var(--color-primary);
     --transition-common: all 200ms ease-in-out;
     --admin-font: 'Nunito Sans';
 
@@ -109,6 +109,16 @@
 /*****************************************************************/
 /*** 2. BASE STYLES                                              */
 /*****************************************************************/
+
+html body.wp-admin,
+html body.wp-admin[class*="admin-color-"] {
+    --wp-admin-theme-color: var(--color-primary);
+    --wp-admin-theme-color--rgb: 140, 0, 255;
+    --wp-admin-theme-color-darker-10: #7e00e6;
+    --wp-admin-theme-color-darker-10--rgb: 126, 0, 230;
+    --wp-admin-theme-color-darker-20: #7000cc;
+    --wp-admin-theme-color-darker-20--rgb: 112, 0, 204;
+}
 
 b, strong {
     font-weight: bolder;
