@@ -4395,7 +4395,7 @@ body.post-type-viwec_template #poststuff .clear, body.post-type-viwec_template_b
 }
 
 #wpcontent #novamira-settings-form label {
-	color: var(--color-foreground);
+	color: var(--color-foreground) !important;
 }
 
 #wpcontent .novamira-client-chooser {
