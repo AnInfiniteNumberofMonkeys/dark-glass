@@ -132,6 +132,27 @@ add_action( 'admin_enqueue_scripts', function () {
             : '',
     ] );
 
+    // Groups .page-title-action buttons living directly inside .wrap into
+    // a shared flex container (see the file header for why a stylesheet
+    // alone can't do this). Enqueued unconditionally like the other
+    // structural fixes above; no Desktop Mode dependency.
+    $desktop_mode_page_title_actions_path = IMDG_PLUGIN_DIR . 'assets/js/desktop-mode-page-title-actions.js';
+    wp_enqueue_script(
+        'imdg-desktop-mode-page-title-actions',
+        IMDG_PLUGIN_URL . 'assets/js/desktop-mode-page-title-actions.js',
+        [],
+        file_exists( $desktop_mode_page_title_actions_path ) ? filemtime( $desktop_mode_page_title_actions_path ) : IMDG_VERSION,
+        true // Load in footer
+    );
+
+    // Everything below this point is OpenStation-specific. Skip it all on
+    // sites where OpenStation isn't installed/active, so none of those
+    // scripts are requested or parsed there. (They each self-guard on
+    // body.os-active too, but that still costs a request and a parse.)
+    if ( ! defined( 'OPENSTATION_VERSION' ) ) {
+        return;
+    }
+
     // Desktop Mode shadow-DOM style injection for <wpd-menu-item> (see file
     // header for why this can't be done via a normal stylesheet). Enqueued
     // unconditionally like the other admin scripts above; it self-guards at
@@ -194,19 +215,6 @@ add_action( 'admin_enqueue_scripts', function () {
         file_exists( $desktop_mode_wallpaper_menu_path ) ? filemtime( $desktop_mode_wallpaper_menu_path ) : IMDG_VERSION,
         true // Load in footer
     );    
-
-    // Groups .page-title-action buttons living directly inside .wrap into
-    // a shared flex container (see the file header for why a stylesheet
-    // alone can't do this). Enqueued unconditionally like the other
-    // structural fixes above; no Desktop Mode dependency.
-    $desktop_mode_page_title_actions_path = IMDG_PLUGIN_DIR . 'assets/js/desktop-mode-page-title-actions.js';
-    wp_enqueue_script(
-        'imdg-desktop-mode-page-title-actions',
-        IMDG_PLUGIN_URL . 'assets/js/desktop-mode-page-title-actions.js',
-        [],
-        file_exists( $desktop_mode_page_title_actions_path ) ? filemtime( $desktop_mode_page_title_actions_path ) : IMDG_VERSION,
-        true // Load in footer
-    );
 
     // Bricks builder new-tab handoff (see file header). Enqueued
     // unconditionally; attaches its click listener immediately regardless
