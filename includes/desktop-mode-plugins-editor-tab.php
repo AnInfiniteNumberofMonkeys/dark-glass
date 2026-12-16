@@ -184,7 +184,11 @@ function imdg_plugins_window_editor_tab_refresh_script() {
 		// renders standalone inside the iframe — it has nothing to find.
 		return;
 	}
-	if ( function_exists( 'openstation_is_enabled' ) && ! openstation_is_enabled() ) {
+	// Bail when OpenStation isn't installed (function missing) as well as
+	// when it's installed but disabled. The old check only covered the
+	// second case, so the script printed on every admin page of sites
+	// without OpenStation.
+	if ( ! function_exists( 'openstation_is_enabled' ) || ! openstation_is_enabled() ) {
 		return;
 	}
 	if ( ! imdg_plugins_window_editor_tab_visible() ) {
