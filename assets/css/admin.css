@@ -598,7 +598,7 @@ wp-admin-bar-wp-logo-external {
 
 /* Folded admin bar height/position */
 .folded #wpadminbar {
-    left: 56px;
+    left: 68px;
 }
 
 /* Focus/transition effects */
@@ -954,10 +954,11 @@ body.woocommerce-admin-page li.wp-has-current-submenu::after {
 
 .folded #adminmenuwrap, .folded #adminmenuback {
     width: 56px !important;
+	top: -4px !important;
 }
 
 .folded #adminmenu li.menu-top {
-    width: 36px;
+    width: 100%;
 }
 
 .folded #wpcontent {
@@ -970,12 +971,22 @@ body.woocommerce-admin-page li.wp-has-current-submenu::after {
     padding: 6px 14px;
 }
 
+.folded #adminmenu a.menu-top {
+    height: 46px;
+	align-items: center;
+}
+
 .folded #adminmenu li.wp-menu-separator {
-    margin: 8px auto 9px auto;
+    margin: -4px auto 8px auto;
+}
+
+.folded #adminmenu li.wp-menu-separator .separator {
+	width: 56px;
+    background: var(--color-white-trans-10);
 }
 
 .folded #adminmenu #collapse-menu {
-    padding: 12px 0;
+    padding: 0;
 }
 
 .folded #adminmenu div.wp-menu-image {
@@ -984,7 +995,6 @@ body.woocommerce-admin-page li.wp-has-current-submenu::after {
 }
 
 .folded #adminmenu .menu-icon-dashboard a.menu-top.menu-top-first {
-    height: 35px;
     margin: 0 0 -8px 0;
 }
 
@@ -1014,7 +1024,7 @@ body.woocommerce-admin-page li.wp-has-current-submenu::after {
     display: none;
 }
 
-.folder #collapse-button .collapse-button-icon {
+.folded #collapse-button .collapse-button-icon {
     width: 56px;
 }
 
@@ -1178,6 +1188,26 @@ body.woocommerce-admin-page li.wp-has-current-submenu::after {
 
 #customize-theme-controls .control-panel-content:not(.control-panel-nav_menus) .control-section:nth-child(2), #customize-theme-controls .control-panel-nav_menus .control-section-nav_menu, #customize-theme-controls .control-section-nav_menu_locations .accordion-section-title {
     border-color: var(--color-border-light);
+}
+
+#collapse-menu #collapse-button:focus, #collapse-menu #collapse-button:hover, #collapse-menu #collapse-button:hover .collapse-button-label {
+	color: var(--color-accent) !important;
+	background: none !important;
+	box-shadow: none;
+}
+
+#collapse-button .collapse-button-icon {
+	margin-top: 4px;
+}
+
+body.folded #collapse-button .collapse-button-icon {
+	width: 100%;
+}
+
+body.folded #adminmenu {
+    display: flex;
+    flex-direction: column;
+    row-gap: 6px;
 }
 
 /* Responsive sidebar */
@@ -3545,8 +3575,8 @@ body.js.block-editor-page #wpcontent {
     }
 
     .folded .interface-interface-skeleton {
-        left: 36px;
-        top: 32px;
+        left: 84px !important;
+        top: 55px;
     }
 }
 
