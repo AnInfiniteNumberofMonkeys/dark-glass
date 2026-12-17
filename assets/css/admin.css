@@ -965,11 +965,6 @@ body.woocommerce-admin-page li.wp-has-current-submenu::after {
     width: 100%;
 }
 
-.folded #wpcontent {
-    margin-left: 66px;
-    width: calc(100% - 80px);
-}
-
 .folded #adminmenu li.menu-top .wp-submenu > li > a {
     font-size: 14px;
     padding: 6px 14px;
