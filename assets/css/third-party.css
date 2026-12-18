@@ -2202,6 +2202,7 @@ table.acp-ie-table.acp-ie-enabled.acp-ie-table tr td.acp-ie-editable:hover {
 .acp-nav-tab-wrapper.-tabsv2 .acp-nav-tab {
 	color: var(--color-primary);
 	border-color: var(--color-primary);
+	line-height: 24px;
 }
 
 .acp-nav-tab-wrapper.-tabsv2 .acp-nav-tab-active {
