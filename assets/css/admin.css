@@ -1547,7 +1547,7 @@ body.bricks_page_bricks-elements .bricks-admin-title-wrapper ul strong {
 }
 
 body.bricks_page_bricks-elements form#bricks-element-manager .submit-wrapper {
-	background: var(--color-white-trans-10);
+	background: var(--color-background-alt);
 }
 
 #bricks-element-manager #the-list tr {
