@@ -1538,6 +1538,22 @@ body.plugin-editor-php #wpbody-content {
 	border: 1px solid var(--color-border);
 }
 
+body.bricks_page_bricks-elements form#bricks-element-manager .wp-list-table {
+	background: none;
+}
+
+body.bricks_page_bricks-elements .bricks-admin-title-wrapper ul strong {
+	color: var(--color-white)
+}
+
+body.bricks_page_bricks-elements form#bricks-element-manager .submit-wrapper {
+	background: var(--color-white-trans-10);
+}
+
+#bricks-element-manager #the-list tr {
+	border-color: var(--color-border) !important;
+}
+
 @media screen and (max-width: 782px) {
     body:not(.os-chromeless):not(.os-active) #wpwrap #wpcontent, body:not(.os-chromeless):not(.os-active) .post-type-product #wpcontent, body:not(.os-chromeless):not(.os-active) .auto-fold #wpcontent {
         padding-left: 0px;
