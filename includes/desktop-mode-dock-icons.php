@@ -1,4 +1,3 @@
-
 <?php
 /**
  * IMDG - Use WordPress 7.2's new admin SVG icons in the OpenStation dock.

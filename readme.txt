@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, wordpress admin, admin panel, backend theme, custo
 Requires at least: 5.9
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.7.9.2
+Stable tag: 1.8.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,7 @@ The Quick Add Bar and Variable Picker are adapted from Bricks Boost by James Liv
 * Unneeded stylesheets are removed, and non-critical ones move to the footer
 * jQuery and its dependent scripts are deferred so they stop blocking the first render
 * WPCodeBox stylesheets load ahead of Bricks stylesheets
+* Plugins that only matter in the back office (OpenStation, Novamira, WP Umbrella and others) no longer load for logged-out visitors. Nothing is deactivated, and wp-admin is unaffected.
 
 Each of these can be adjusted or turned off per site with filters (see FAQ).
 
@@ -116,7 +117,20 @@ The admin theme itself does not: all admin styles are scoped to WordPress admin 
 
 * `imdg_optimize_frontend_styles` — return false to leave front-end stylesheets alone (fine-tune with `imdg_dequeue_styles` and `imdg_footer_styles`)
 * `imdg_defer_scripts_enabled` — return false to stop deferring scripts (fine-tune with `imdg_defer_scripts`, `imdg_defer_scripts_exclude` and `imdg_keep_jquery_blocking_on_products`)
+* `imdg_frontend_plugin_filter` — return false to load every plugin for visitors again (this also removes the must-use file)
 * `imdg_cdn_purge_enabled` — return false to restore the default Rocket.net purge link
+
+= Which plugins are skipped for visitors, and can I change that? =
+
+OpenStation, Novamira, Novamira Pro, WP Umbrella, Admin Columns Pro, Bricks Navigator and TinyPNG. WP Umbrella keeps loading if its hardening options are on, and TinyPNG keeps loading if WebP/AVIF conversion is set up. Dark Glass does this with a small file it installs in `wp-content/mu-plugins/`, and removes when you deactivate Dark Glass.
+
+Change the list per site in wp-config.php, using plugin folder names:
+
+* `define( 'IMFPF_EXTRA', array( 'happyfiles-pro' ) );` skips more plugins
+* `define( 'IMFPF_KEEP', array( 'wp-health' ) );` keeps a plugin loading
+* `define( 'IMFPF_DISABLE', true );` turns the filter off
+
+Only add plugins that do nothing for visitors. HappyFiles provides galleries and AltText.ai fills in missing alt text, so check those first.
 
 = Can I customise the colours? =
 
@@ -138,6 +152,11 @@ The Customizer has partial coverage. Most core controls are styled; edge cases m
 4. Plugins page styled with status indicators.
 
 == Changelog ==
+
+= 1.8.6 =
+* New: back-office-only plugins no longer load for logged-out visitors. This replaces the standalone Front-end Plugin Filter must-use plugin, which is upgraded in place.
+* New since 1.0.0 of the filter: all plugins load whenever WordPress has to rebuild its permalink rules, so no plugin's URLs can go missing.
+* Fixed: a blank line at the start of one file was sent ahead of every page, which makes RSS feeds and other XML invalid.
 
 = 1.7.9.2 =
 * New: Quick Add Bar for the Bricks builder, adapted from Bricks Boost with permission.
