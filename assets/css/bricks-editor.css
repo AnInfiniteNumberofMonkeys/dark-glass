@@ -555,6 +555,23 @@ body.at-expand-spacing #bricks-panel-element [data-control=number].has-variables
   padding-inline-end: 0 !important;
 }
 
+/* Hide the native Bricks variable picker buttons (the CSS icon inside inputs).
+   Bricks sets display: flex !important on the bare class, so the body prefix
+   is needed to win. The Variable Manager, typed var() values and the
+   right-click Variable Picker are not affected. */
+body .variable-picker-button {
+	display: none !important;
+}
+
+/* Bricks squares off the input's end corners to meet the button. Round them
+   again, except where another button still sits there, and in the border
+   radius control, whose four inputs share one outline. */
+body [data-control=number].has-variables:not(.has-dynamic-data):not([controlkey=radius] *) > input,
+body [data-control=text].has-variables:not(.has-dynamic-data):not(.has-copy-to-clipboard) > .input-wrapper input {
+	border-start-end-radius: var(--builder-border-radius) !important;
+	border-end-end-radius: var(--builder-border-radius) !important;
+}
+
 /* Extra bottom padding in controls panel so last control isn't cramped against the bottom edge */
 .regular-controls-wrapper {
     padding-bottom: 50vh !important;

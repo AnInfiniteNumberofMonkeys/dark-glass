@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, wordpress admin, admin panel, backend theme, custo
 Requires at least: 5.9
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.8.6
+Stable tag: 1.8.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -152,6 +152,9 @@ The Customizer has partial coverage. Most core controls are styled; edge cases m
 4. Plugins page styled with status indicators.
 
 == Changelog ==
+
+= 1.8.7 =
+* New: the CSS variable buttons inside Bricks builder inputs are hidden. The Variable Manager stays on, and right-clicking an input still opens the Variable Picker.
 
 = 1.8.6 =
 * New: back-office-only plugins no longer load for logged-out visitors. This replaces the standalone Front-end Plugin Filter must-use plugin, which is upgraded in place.
