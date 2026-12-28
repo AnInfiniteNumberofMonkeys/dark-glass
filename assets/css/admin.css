@@ -3477,6 +3477,24 @@ body.js.block-editor-page #wpcontent {
 	display: none;
 }
 
+.components-panel__header > div[role="tablist"] {
+	column-gap: 1rem;
+}
+
+.components-panel__header button {
+    border-radius: var(--radius-md);
+    height: 40px;
+    margin-top: 4px;
+	border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+}
+
+.components-panel__header button[aria-selected="true"] {
+    color: var(--color-white);
+    background: var(--color-primary);
+}
+
+
 
 @media only screen and (min-width: 782px) {
     .block-editor__container {
