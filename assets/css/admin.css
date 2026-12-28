@@ -3484,7 +3484,7 @@ body.js.block-editor-page #wpcontent {
 .components-panel__header button {
     border-radius: var(--radius-md);
     height: 40px;
-    margin-top: 4px;
+    margin: 4px 0 6px;
 	border: 2px solid var(--color-primary);
     color: var(--color-primary);
 }
