@@ -40,4 +40,3 @@ require_once IMDG_PLUGIN_DIR . 'includes/desktop-mode-accent-swatch.php';
 require_once IMDG_PLUGIN_DIR . 'includes/cdn-purge.php';
 require_once IMDG_PLUGIN_DIR . 'includes/bricks-builder-tools.php';
 require_once IMDG_PLUGIN_DIR . 'includes/desktop-mode-dock-icons.php';
-require_once IMDG_PLUGIN_DIR . 'includes/wp-admin-theme-color.php';
