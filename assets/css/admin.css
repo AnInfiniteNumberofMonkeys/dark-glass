@@ -3489,11 +3489,19 @@ body.js.block-editor-page #wpcontent {
     color: var(--color-primary);
 }
 
+.components-panel__header button:not([aria-selected="true"]):hover {
+	background: var(--color-diffused);
+}
+
 .components-panel__header button[aria-selected="true"] {
     color: var(--color-white);
     background: var(--color-primary);
 }
 
+.components-panel__header button span {
+	box-shadow: none !important;
+	background: none !important;
+}
 
 
 @media only screen and (min-width: 782px) {
