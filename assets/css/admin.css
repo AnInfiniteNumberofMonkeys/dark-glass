@@ -114,16 +114,6 @@
 	--sidebar-width: 68px;
 }
 
-html body.wp-admin,
-html body.wp-admin[class*="admin-color-"] {
-    --wp-admin-theme-color: var(--color-primary);
-    --wp-admin-theme-color--rgb: 140, 0, 255;
-    --wp-admin-theme-color-darker-10: #7e00e6;
-    --wp-admin-theme-color-darker-10--rgb: 126, 0, 230;
-    --wp-admin-theme-color-darker-20: #7000cc;
-    --wp-admin-theme-color-darker-20--rgb: 112, 0, 204;
-}
-
 b, strong {
     font-weight: bolder;
 }
@@ -409,10 +399,6 @@ html.wp-toolbar {
 
 .login .dashicons-hidden:before {
     color: var(--color-muted) !important;
-}
-
-.dashicons-visibility:before {
-    color: var(--color-muted);
 }
 
 .wp-hide-pw .dashicons-visibility {
