@@ -3498,7 +3498,7 @@ body.js.block-editor-page #wpcontent {
     background: var(--color-primary);
 }
 
-.components-panel__header button span {
+.components-panel__header button span:after {
 	box-shadow: none !important;
 	background: none !important;
 }
