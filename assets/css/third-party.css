@@ -4226,6 +4226,10 @@ body.os-chromeless.imdg-window-unfocused .bricks-admin-inner .box-wrapper::after
   border-color: var(--color-primary);
 }
 
+.fsm_app_bar {
+	top: 62px;
+}
+
 
 /*****************************/
 /*** PDF Invoices ************/
